@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymverse | Trainer Dashboard</title>
+    <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🏋 GYMVERSE</h2>
+    <p class="role">TRAINER PANEL</p>
+
+    <a href="#overview">Dashboard</a>
+    <a href="#members">My Members</a>
+    <a href="#schedule">Training Schedule</a>
+    <a href="#progress">Member Progress</a>
+    <a href="#workout">Workout Plans</a>
+    <a href="#diet">Diet Plans</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#profile">My Profile</a>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<main class="main-content" id="overview">
+
+    <header>
+        <div>
+            <h1>Trainer Dashboard</h1>
+            <p>Manage your training activities.</p>
+        </div>
+        <span class="user-tag">TRAINER</span>
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>Assigned Members</h3>
+            <h2>20</h2>
+            <p>Total members</p>
+        </div>
+
+        <div class="card">
+            <h3>Today's Sessions</h3>
+            <h2>5</h2>
+            <p>Training sessions</p>
+        </div>
+
+        <div class="card">
+            <h3>Completed Sessions</h3>
+            <h2>3</h2>
+            <p>Today's progress</p>
+        </div>
+
+        <div class="card">
+            <h3>Experience</h3>
+            <h2>3 Years</h2>
+            <p>Training experience</p>
+        </div>
+
+    </section>
+
+    <section class="content-section" id="members">
+        <h2>My Members</h2>
+        <div class="panel">
+            <p>View your assigned gym members and their details.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="schedule">
+        <h2>Training Schedule</h2>
+        <div class="panel">
+            <p>Manage daily training sessions and timings.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="progress">
+        <h2>Member Progress</h2>
+        <div class="panel">
+            <p>Monitor fitness progress of assigned members.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="workout">
+        <h2>Workout Plans</h2>
+        <div class="panel">
+            <p>Create and manage workout plans for members.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="diet">
+        <h2>Diet Plans</h2>
+        <div class="panel">
+            <p>Provide diet recommendations to assigned members.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="attendance">
+        <h2>Attendance</h2>
+        <div class="panel">
+            <p>View and manage training session attendance.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="profile">
+        <h2>My Profile</h2>
+        <div class="panel">
+            <p>Manage your trainer profile and specialization.</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="dash.js"></script>
+</body>
+</html>

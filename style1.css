@@ -1,0 +1,94 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101820;
+    color: #F4F6F8;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #202B32;
+}
+
+.navbar h2 {
+    color: #B8F34A;
+    letter-spacing: 2px;
+}
+
+.navbar p {
+    color: #A8B2BC;
+    font-size: 12px;
+}
+
+.container {
+    flex: 1;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.container h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #A8B2BC;
+    margin-bottom: 45px;
+}
+
+.role-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.role-btn {
+    width: 230px;
+    padding: 30px 15px;
+    background: #202B32;
+    color: #B8F34A;
+    border: 2px solid #303D43;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.role-btn span {
+    display: block;
+    color: #A8B2BC;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.role-btn:hover {
+    background: #B8F34A;
+    color: #101820;
+    transform: translateY(-8px);
+}
+
+.role-btn:hover span {
+    color: #101820;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #A8B2BC;
+    letter-spacing: 3px;
+}

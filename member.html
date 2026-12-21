@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymverse | Member Dashboard</title>
+    <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🏋 GYMVERSE</h2>
+    <p class="role">MEMBER PANEL</p>
+
+    <a href="#overview">Dashboard</a>
+    <a href="#membership">My Membership</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#trainer">My Trainer</a>
+    <a href="#plans">Workout & Diet</a>
+    <a href="#payments">Payments</a>
+    <a href="#events">Events & Challenges</a>
+    <a href="#profile">My Profile</a>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<main class="main-content" id="overview">
+
+    <header>
+        <div>
+            <h1>Member Dashboard</h1>
+            <p>Welcome to your fitness journey!</p>
+        </div>
+        <span class="user-tag">MEMBER</span>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Membership</h3>
+            <h2>Active</h2>
+            <p>Current membership status</p>
+        </div>
+
+        <div class="card">
+            <h3>Attendance</h3>
+            <h2>12 Days</h2>
+            <p>This month</p>
+        </div>
+
+        <div class="card">
+            <h3>Trainer</h3>
+            <h2>Assigned</h2>
+            <p>Your personal trainer</p>
+        </div>
+
+        <div class="card">
+            <h3>Points</h3>
+            <h2>250</h2>
+            <p>Fitness reward points</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="membership">
+        <h2>My Membership</h2>
+        <div class="panel">
+            <p>Plan: Monthly Membership</p>
+            <p>Status: Active</p>
+            <p>Expiry Date: To be updated</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="attendance">
+        <h2>My Attendance</h2>
+        <div class="panel">
+            <p>View your daily gym attendance records here.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="trainer">
+        <h2>My Trainer</h2>
+        <div class="panel">
+            <p>View your assigned trainer details here.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="plans">
+        <h2>Workout & Diet Plans</h2>
+        <div class="panel">
+            <p>Your workout schedule and diet recommendations will appear here.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="payments">
+        <h2>Payment History</h2>
+        <div class="panel">
+            <p>View membership payment records here.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="events">
+        <h2>Events & Challenges</h2>
+        <div class="panel">
+            <p>Explore upcoming yoga sessions, health camps and fitness challenges.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="profile">
+        <h2>My Profile</h2>
+        <div class="panel">
+            <p>Manage your personal information here.</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="dash.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gymverse | Registration</title>
+
+    <link rel="stylesheet" href="styleregist.css">
+</head>
+<body>
+
+    <div class="register-container">
+
+        <div class="logo">
+            🏋 GYMVERSE
+        </div>
+
+        <h1>CREATE ACCOUNT</h1>
+
+        <p class="subtitle">
+            Join Gymverse and start your fitness journey.
+        </p>
+
+        <h3 id="roleTitle">MEMBER REGISTRATION</h3>
+
+        <form id="registerForm">
+
+            <!-- Common Fields -->
+
+            <label>Full Name</label>
+            <input type="text" id="name"
+                placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+                placeholder="Enter your phone number"
+                pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                placeholder="Create password" minlength="8" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                placeholder="Confirm password" required>
+
+            <!-- Member Fields -->
+
+            <div id="memberFields" class="role-fields">
+
+                <label>Fitness Goals</label>
+                <select id="fitnessGoals">
+                    <option value="">Select your goal</option>
+                    <option value="Weight Loss">Weight Loss</option>
+                    <option value="Muscle Building">Muscle Building</option>
+                    <option value="Fitness">General Fitness</option>
+                    <option value="Strength">Strength Training</option>
+                </select>
+
+            </div>
+
+            <!-- Trainer Fields -->
+
+            <div id="trainerFields" class="role-fields">
+
+                <label>Specialization</label>
+                <input type="text" id="specialization"
+                    placeholder="e.g. Yoga, Strength Training">
+
+                <label>Experience (Years)</label>
+                <input type="number" id="experience"
+                    placeholder="Enter your experience" min="0">
+
+            </div>
+
+            <!-- Staff Fields -->
+
+            <div id="staffFields" class="role-fields">
+
+                <label>Staff Position</label>
+                <select id="staffPosition">
+                    <option value="">Select position</option>
+                    <option value="Receptionist">Receptionist</option>
+                    <option value="Manager">Manager</option>
+                    <option value="Accountant">Accountant</option>
+                    <option value="Other">Other</option>
+                </select>
+
+            </div>
+
+            <button type="submit">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="login1.html">Login Here</a>
+        </p>
+
+        <a href="login1.html" class="back">
+            ← Change Role
+        </a>
+
+    </div>
+
+    <script src="regist.js"></script>
+
+</body>
+</html>

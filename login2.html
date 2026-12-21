@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gymverse | Login</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="logo">
+            🏋 GYMVERSE
+        </div>
+
+        <h1>WELCOME BACK!</h1>
+
+        <p class="subtitle">
+            Login to continue your fitness journey.
+        </p>
+
+        <h3 id="roleTitle">MEMBER LOGIN</h3>
+
+        <form onsubmit="loginUser(event)">
+
+            <label>Email Address</label>
+            <input type="email"
+                id="email"
+                placeholder="Enter your email"
+                required>
+
+            <label>Password</label>
+            <input type="password"
+                id="password"
+                placeholder="Enter your password"
+                required>
+
+            <button type="submit">
+                LOGIN
+            </button>
+
+        </form>
+
+        <p class="register">
+            Don't have an account?
+            <a href="register.html">Register Here</a>
+        </p>
+
+        <a href="login1.html" class="back">
+            ← Change Role
+        </a>
+
+    </div>
+
+    <script src="java2.js"></script>
+</body>
+</html>

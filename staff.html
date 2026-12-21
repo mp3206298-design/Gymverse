@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymverse | Staff Dashboard</title>
+    <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🏋 GYMVERSE</h2>
+    <p class="role">STAFF PANEL</p>
+
+    <a href="#overview">Dashboard</a>
+    <a href="#members">Member Management</a>
+    <a href="#registration">New Registrations</a>
+    <a href="#membership">Membership Management</a>
+    <a href="#attendance">Attendance Records</a>
+    <a href="#payments">Payment Management</a>
+    <a href="#events">Events Management</a>
+    <a href="#profile">My Profile</a>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<main class="main-content" id="overview">
+
+    <header>
+        <div>
+            <h1>Staff Dashboard</h1>
+            <p>Manage daily gym operations.</p>
+        </div>
+        <span class="user-tag">STAFF</span>
+    </header>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>Total Members</h3>
+            <h2>150</h2>
+            <p>Registered members</p>
+        </div>
+
+        <div class="card">
+            <h3>New Registrations</h3>
+            <h2>12</h2>
+            <p>This month</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Memberships</h3>
+            <h2>120</h2>
+            <p>Currently active</p>
+        </div>
+
+        <div class="card">
+            <h3>Pending Payments</h3>
+            <h2>8</h2>
+            <p>Payment follow-ups</p>
+        </div>
+
+    </section>
+
+    <section class="content-section" id="members">
+        <h2>Member Management</h2>
+        <div class="panel">
+            <p>View and manage registered gym members.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="registration">
+        <h2>New Registrations</h2>
+        <div class="panel">
+            <p>Review new member registration requests.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="membership">
+        <h2>Membership Management</h2>
+        <div class="panel">
+            <p>Manage membership plans and expiry dates.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="attendance">
+        <h2>Attendance Records</h2>
+        <div class="panel">
+            <p>View and maintain member attendance records.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="payments">
+        <h2>Payment Management</h2>
+        <div class="panel">
+            <p>Manage payments and outstanding balances.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="events">
+        <h2>Events Management</h2>
+        <div class="panel">
+            <p>Manage gym events, workshops and fitness challenges.</p>
+        </div>
+    </section>
+
+    <section class="content-section" id="profile">
+        <h2>My Profile</h2>
+        <div class="panel">
+            <p>Manage your staff information.</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="dash.js"></script>
+</body>
+</html>
